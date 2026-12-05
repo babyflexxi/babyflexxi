@@ -6,10 +6,11 @@
 
 <p align="center"><a href="https://github.com/babyflexxi">GitHub</a></p>
 
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![GitHub Views](https://gitviews.com/user/babyflexxi.svg?style=modern)
 <details open>
 <summary><b>📌 Top projects</b></summary>
 <br/>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![GitHub Views](https://gitviews.com/user/babyflexxi.svg?style=modern)
+
 <p align="center">
   <img src="https://www.gitskins.com/api/section/projects?username=babyflexxi&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F211923617%3Fu%3D02e9c4187a5419ac7ff323fae99fccc109e25172%26v%3D4" alt="babyflexxi projects visual" />
 </p>
