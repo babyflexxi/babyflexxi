@@ -60,6 +60,6 @@
 
 </details>
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![GitHub Views](https://gitviews.com/user/babyflexxi.svg?style=modern)
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![GitHub Views](https://gitviews.com/user/babyflexxi.svg?style=modern)
 
 <p align="center"><sub>BabyFlexxi · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
