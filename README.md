@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/hero?username=babyflexxi&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F211923617%3Fu%3D02e9c4187a5419ac7ff323fae99fccc109e25172%26v%3D4" alt="babyflexxi hero visual" />
 </p>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![GitHub Views](https://gitviews.com/user/babyflexxi.svg?style=modern)
+
 <p align="center"><b>BabyFlexxi</b> · Product-minded developer<br/><sub>Building in public on GitHub.</sub></p>
 
 <p align="center"><a href="https://github.com/babyflexxi">GitHub</a></p>
@@ -9,7 +9,7 @@
 <details open>
 <summary><b>📌 Top projects</b></summary>
 <br/>
-
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![GitHub Views](https://gitviews.com/user/babyflexxi.svg?style=modern)
 <p align="center">
   <img src="https://www.gitskins.com/api/section/projects?username=babyflexxi&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F211923617%3Fu%3D02e9c4187a5419ac7ff323fae99fccc109e25172%26v%3D4" alt="babyflexxi projects visual" />
 </p>
