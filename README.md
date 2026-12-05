@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://github.com/babyflexxi">GitHub</a></p>
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![GitHub Views](https://gitviews.com/user/babyflexxi.svg?style=modern)
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![GitHub Views](https://gitviews.com/user/babyflexxi.svg?style=modern)
 <details open>
 <summary><b>📌 Top projects</b></summary>
 <br/>
